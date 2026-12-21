@@ -493,5 +493,130 @@ const archivedProducts = [
     "interpretation": "얼굴 모양 쿠키와 전통 문양을 담은 원통 패키지를 함께 구성했습니다.",
     "details": [],
     "related": []
+  },
+  {
+    "id": "moju-chocolate",
+    "name": "모주 초콜릿",
+    "en": "MOJU CHOCOLATE",
+    "category": "chocolate",
+    "categoryLabel": "CHOCOLATE",
+    "image": "assets/moju-chocolate.webp",
+    "size": [
+      756,
+      1344
+    ],
+    "crop": [
+      0,
+      0,
+      756,
+      1344
+    ],
+    "alt": "한지 느낌의 상자 6칸에 호리병 모양 모주 초콜릿이 담긴 이미지",
+    "lead": "호리병에 담긴 모주를 한 알의 초콜릿으로.",
+    "description": "전주의 모주를 담는 호리병의 형태를 초콜릿으로 옮긴 시안입니다. 한지 질감의 상자 6칸에 한 알씩 담고, 매듭 장식으로 선물의 인상을 더했습니다.",
+    "motif": "전주의 술 모주와 그것을 담는 호리병의 둥근 형태에서 출발했습니다.",
+    "interpretation": "호리병 모양 초콜릿에 이름 띠를 두르고, 은은한 문양의 미색 상자에 6구로 구성했습니다.",
+    "details": [],
+    "related": []
+  },
+  {
+    "id": "mapae-chocolate",
+    "name": "마패 초콜릿",
+    "en": "MAPAE CHOCOLATE",
+    "category": "chocolate",
+    "categoryLabel": "CHOCOLATE",
+    "image": "assets/mapae-chocolate.webp",
+    "size": [
+      1152,
+      864
+    ],
+    "crop": [
+      0,
+      0,
+      1152,
+      864
+    ],
+    "alt": "짙은 남색 상자에 말 문양을 새긴 원형 마패 초콜릿 3개가 담긴 이미지",
+    "lead": "말이 달리는 마패를 손안의 초콜릿으로.",
+    "description": "조선 암행어사의 상징인 마패를 초콜릿으로 재해석한 시안입니다. 구름과 달리는 말을 새긴 원형 초콜릿 세 알을 짙은 남색 상자에 나란히 담았습니다.",
+    "motif": "관리의 신표였던 마패의 둥근 형태와 말 문양에서 출발했습니다.",
+    "interpretation": "고리가 달린 마패의 실루엣과 부조 문양을 초콜릿 표면에 옮기고, 색이 다른 세 가지 초콜릿으로 구성했습니다.",
+    "details": [],
+    "related": []
+  },
+  {
+    "id": "gat-chocolate",
+    "name": "갓 초콜릿",
+    "en": "GAT CHOCOLATE",
+    "category": "chocolate",
+    "categoryLabel": "CHOCOLATE",
+    "image": "assets/gat-chocolate.webp",
+    "size": [
+      1152,
+      864
+    ],
+    "crop": [
+      0,
+      0,
+      1152,
+      864
+    ],
+    "alt": "짙은 남색 상자에 갓 모양 초콜릿 3개가 동심원 받침 위에 놓인 이미지",
+    "lead": "선비의 갓을 세 가지 표정의 초콜릿으로.",
+    "description": "선비의 갓을 위에서 내려다본 모습으로 풀어낸 초콜릿 시안입니다. 갓의 대우(모자 부분)는 초콜릿으로, 넓은 양태(챙)는 동심원 받침 그래픽으로 표현했습니다.",
+    "motif": "조선 선비의 갓, 특히 대우와 양태의 구조에서 출발했습니다.",
+    "interpretation": "꽃무늬·빗살무늬·민무늬로 표정을 달리한 세 알의 초콜릿을 담고, 상자에는 창살을 닮은 선 문양을 적용했습니다.",
+    "details": [],
+    "related": []
+  },
+  {
+    "id": "dancheong-rafter-chocolate",
+    "name": "경기전 단청 서까래 초콜릿",
+    "en": "GYEONGGIJEON DANCHEONG RAFTER CHOCOLATES",
+    "category": "chocolate",
+    "categoryLabel": "CHOCOLATE",
+    "image": "assets/dancheong-rafter-chocolate.webp",
+    "size": [
+      1152,
+      864
+    ],
+    "crop": [
+      0,
+      0,
+      1152,
+      864
+    ],
+    "alt": "경기전 처마 단청 그림이 담긴 녹색 상자에 서까래 모양 막대 초콜릿이 줄지어 놓인 이미지",
+    "lead": "경기전 처마의 서까래와 단청을 막대 초콜릿으로.",
+    "description": "전주 경기전 처마 아래 서까래와 단청에서 출발한 막대 초콜릿 시안입니다. 단청 문양을 두른 원통형 초콜릿을 서까래처럼 나란히 배치하고, 상자에는 경기전 건물과 처마 그림을 담았습니다.",
+    "motif": "전주 경기전 처마의 서까래가 나란히 이어지는 모습과 그 끝에 그려진 단청 문양에 주목했습니다.",
+    "interpretation": "서까래를 닮은 막대 초콜릿에 단청 색띠와 꽃문양을 입히고, 다크·화이트 초콜릿을 섞어 구성했습니다. 뚜껑 안쪽에는 처마 단청을, 바깥 슬리브에는 경기전 정면을 그렸습니다.",
+    "details": [],
+    "related": []
+  },
+  {
+    "id": "morning-calm-chocolate",
+    "name": "고요한 아침의 나라",
+    "en": "LAND OF MORNING CALM",
+    "category": "chocolate",
+    "categoryLabel": "CHOCOLATE",
+    "image": "assets/morning-calm-chocolate.webp",
+    "size": [
+      1024,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "alt": "검정 상자 위로 산과 소나무 팝업이 솟은 두 개의 초콜릿 패키지 이미지",
+    "lead": "산수화가 솟아오르는 검은 상자의 초콜릿.",
+    "description": "‘고요한 아침의 나라’를 주제로 산과 소나무, 성곽을 담은 초콜릿 패키지 시안입니다. 상자 위로 겹겹의 산수 풍경이 입체로 솟아오르며, 기본 초콜릿과 도라지 초콜릿 두 종을 각 10구로 구성했습니다.",
+    "motif": "겹겹이 이어지는 산과 소나무, 그 아래 성곽이 있는 한국의 산수 풍경에서 출발했습니다.",
+    "interpretation": "검은 바탕에 금색 선으로 산수화를 그리고, 상자 윗부분을 산 모양 팝업으로 세웠습니다. 두 상자를 성곽 받침에 나란히 놓으면 하나의 풍경이 이어지도록 구상했습니다.",
+    "details": [],
+    "related": []
   }
 ];
